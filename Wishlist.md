@@ -24,7 +24,7 @@
 - [ ] finish the Nadocast paper
     - [ ] figure out the case studies
 - [ ] add `latest.png`  to data.nadocast.com
-- [ ] compare 2020 14Z (w/HRRR) to New New 2022 models
+- [ ] compare 2020 14Z (w/HRRR) to New New 2022 models 12Z
 
 ## Todo for orientation
 
